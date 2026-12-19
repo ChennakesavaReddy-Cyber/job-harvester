@@ -42303,24 +42303,6 @@
     "clearance_required": false
   },
   {
-    "id": "ash-openai-e0bc98d6-a079-4821-89a2-0dedd9a6082d",
-    "company": "OpenAI",
-    "title": "Executive Recruiting Coordinator, London",
-    "location": "London, UK",
-    "url": "https://jobs.ashbyhq.com/openai/e0bc98d6-a079-4821-89a2-0dedd9a6082d",
-    "description": "OpenAI\u2019s mission is to ensure that artificial general intelligence benefits all of humanity. Hiring the right people \u2014 especially at the executive level \u2014 is one of the most important ways we pursue this mission.\n\nWe\u2019re looking for an Executive Recruiting Coordinator to help deliver an exceptional candidate experience and support the hiring of OpenAI\u2019s most senior, high-impact talent. You\u2019ll work closely with our Executive Recruiting team to schedule interviews, manage logistics, and act as a trusted partner to candidates and internal stakeholders alike.\n\n\nABOUT THE ROLE\n\nAs an Executive Recruiting Coordinator, you will:\n\n - Own end-to-end scheduling for executive interviews \u2014 often across time zones, calendars, and last-minute changes.\n\n - Create an unforgettable candidate experience for in-office visits, coordinating with our Workplace and Catering teams to provide candidates with a comfortable and inviting experience.\n\n - Go above and beyond for unique or unconventional candidate experiences, such as external dinners, off-hours greets, and gift procurement.\n\n - Be the primary point of contact for candidates throughout their interview process, ensuring a seamless and thoughtful experience.\n\n - Partner with Executive Operations, Executive Assistants, and recruiters to coordinate complex and high-priority interview loops.\n\n - Manage candidate travel and sensitive communications with discretion and speed.\n\n - Support interviewer training logistics and maintain documentation in Ashby and Notion.\n\n - Identify and suggest ways to improve coordination processes, tools, and documentation as we scale.\n\n\nTHIS ROLE MAY BE A FIT IF YOU:\n\n - Have 2+ years of executive or C-level recruiting coordination experience\n\n - Are detail-oriented and thrive in fast-paced, high-stakes, high-ambiguity settings where priorities shift quickly.\n\n - Are highly skilled in calendar tools (e.g. Google Calendar, Ashby) and collaboration platforms (e.g. Slack, Notion).\n\n - Communicate clearly and proactively, especially when navigating high-stakes or sensitive scheduling scenarios.\n\n - Care deeply about creating a world-class candidate experience and know how to deliver it consistently.\n\n\nBONUS POINTS (NOT REQUIRED):\n\n - Experience supporting executive recruiting at a tech company or fast-growing startup.\n\n - Familiarity with interviewer training logistics, feedback workflows, or recruiting ops tooling.\n\n - A process improvement mindset \u2014 you\u2019ve contributed to better systems, documentation, or team operations.\n\n - Interest in the AI space or OpenAI\u2019s mission.\n\n\nWHY JOIN US?\n\nIn this role, you\u2019ll operate at the heart of OpenAI\u2019s executive hiring engine. Your work will directly impact how we engage top talent, how we grow our leadership, and how we deliver a candidate experience that reflects the caliber of our mission. You\u2019ll be supported by a tight-knit team of recruiters, coordinators, and cross-functional partners \u2014 all focused on hiring exceptional people to ensure AGI benefits everyone.\n\nLocation: London\n\nType: Full-time\n\n\n\nAbout OpenAI\n\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n\nWe are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n\nFor additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement https://cdn.openai.com/policies/eeo-policy-statement.pdf.\n\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n\nTo notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form https://form.asana.com/?d=57018692298241&k=5MqR40fZd7jlxVUh5J-UeA. No response will be provided to inquiries unrelated to job posting compliance.\n\nWe are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link https://form.asana.com/?k=bQ7w9h3iexRlicUdWRiwvg&d=57018692298241.\n\nOpenAI Global Applicant Privacy Policy https://cdn.openai.com/policies/global-employee-and-contractor-privacy-policy.pdf\n\nAt OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
-    "ats": "ashby",
-    "posted_at": "2026-12-02T16:50:50.954+00:00",
-    "tags": [],
-    "specialization": "Cybersecurity & AppSec",
-    "experience_level": "Mid-Level (3\u20135 yrs)",
-    "work_mode": "On-site",
-    "region": "Other / Remote",
-    "h1b_available": true,
-    "opt_friendly": true,
-    "clearance_required": false
-  },
-  {
     "id": "ash-openai-53479b67-0159-4012-88b9-b91d2fdad505",
     "company": "OpenAI",
     "title": "Recruiting Coordinator",
@@ -49539,7 +49521,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10423968/security-engineer-cs-security",
     "description": "Are you passionate about delivering innovative security solutions and protecting millions of customers through a blend of deep security expertise, hands-on coding, and building scalable security guardrails",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.150656+00:00",
+    "posted_at": "2026-12-19T16:24:27.013643+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -49557,7 +49539,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10544617/security-engineer-aws-security",
     "description": "Amazon Web Services (AWS) is the leading cloud provider, providing virtualised infrastructure, storage, networking, messaging, and many other services to customers all over the world. AWS runs a globally",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.150832+00:00",
+    "posted_at": "2026-12-19T16:24:27.013828+00:00",
     "tags": [
       "aws"
     ],
@@ -49577,7 +49559,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10626256/security-engineer-aws-security",
     "description": "Come and build innovative services that protect our cloud from security threats.As a Security Engineer (SecEng), you\u2019ll help to build and manage services that detect and automate the mitigation of cybersecurity",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.150971+00:00",
+    "posted_at": "2026-12-19T16:24:27.013970+00:00",
     "tags": [
       "aws"
     ],
@@ -49597,7 +49579,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10601538/security-engineer-cs-security",
     "description": "Are you passionate about delivering innovative security solutions and protecting millions of customers through a blend of deep security expertise, hands-on coding, and building scalable security guardrails",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.151110+00:00",
+    "posted_at": "2026-12-19T16:24:27.014114+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -49615,7 +49597,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10535198/security-engineer-aws-security",
     "description": "We're looking for a Security Engineer to join the team that secures the foundational Identity and crypto services powering AWS.You'll work directly with service teams across some of the most critical systems",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.151236+00:00",
+    "posted_at": "2026-12-19T16:24:27.014243+00:00",
     "tags": [
       "aws"
     ],
@@ -49635,7 +49617,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10512090/security-engineer-ads-security",
     "description": "The ideal candidate will have a broad understanding of proactive security, have past experience leading security assessments, and have the ability to work with product and engineering teams in designing",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.151379+00:00",
+    "posted_at": "2026-12-19T16:24:27.014389+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -49653,7 +49635,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10576159/security-engineer-platform-security",
     "description": "Come join Earth\u2019s most customer-centric company! Amazon is looking for a Security Engineer with strong insight and passion for security to ensure our infrastructure is designed and built to the highest",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.151509+00:00",
+    "posted_at": "2026-12-19T16:24:27.014524+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -49671,7 +49653,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10564381/security-engineer-cs-security",
     "description": "Are you passionate about delivering innovative security solutions and protecting millions of customers through a blend of deep security expertise, hands-on coding, and building scalable security guardrails",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.151652+00:00",
+    "posted_at": "2026-12-19T16:24:27.014660+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -49689,7 +49671,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10568038/security-engineer-ai-security",
     "description": "Join the team that helps protect the Amazon and our customers. The scale of Amazon and diversity of customers means your work would have far-reaching impacts across a broad range of industries around the",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.151776+00:00",
+    "posted_at": "2026-12-19T16:24:27.014784+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -49707,7 +49689,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10499317/security-engineer-aws-security",
     "description": "Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance with the ability to successfully complete an Organisational Suitability Assessment.",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.151902+00:00",
+    "posted_at": "2026-12-19T16:24:27.014911+00:00",
     "tags": [
       "aws"
     ],
@@ -49727,7 +49709,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10568241/application-security-engineer",
     "description": "Help us protect not only the Amazon Web Services (AWS) cloud computing environment but all of our customers as well! Since 2006, our great team at AWS has been enabling our customers to bring great ideas",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.152025+00:00",
+    "posted_at": "2026-12-19T16:24:27.015035+00:00",
     "tags": [
       "aws"
     ],
@@ -49747,7 +49729,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10573366/application-security-engineer",
     "description": "Help us protect not only the Amazon Web Services (AWS) cloud computing environment but all of our customers as well! Since 2006, our great team at AWS has been enabling our customers to bring great ideas",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.152150+00:00",
+    "posted_at": "2026-12-19T16:24:27.015160+00:00",
     "tags": [
       "aws"
     ],
@@ -49767,7 +49749,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10585263/security-engineer-iii",
     "description": "Help us protect not only the Amazon Web Services (AWS) cloud computing environment but all of our customers as well!  Since 2006, our great team at AWS has been enabling our customers to bring great ideas",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.152285+00:00",
+    "posted_at": "2026-12-19T16:24:27.015282+00:00",
     "tags": [
       "aws"
     ],
@@ -49787,7 +49769,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10568447/security-engineer-aws-security",
     "description": "The AppSec Security Engineer evaluates service design and architecture and performs deep-dive security assessments to ensure applications and services meet a high security bar before launch. This role",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.152408+00:00",
+    "posted_at": "2026-12-19T16:24:27.015416+00:00",
     "tags": [
       "aws"
     ],
@@ -49807,7 +49789,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10432868/security-engineer-leo-security",
     "description": "We are open to hiring candidates to work out of one of the following locations:Redmond, WA, USALeo is an initiative to launch a constellation of Low Earth Orbit satellites that will provide low-latency,",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.152535+00:00",
+    "posted_at": "2026-12-19T16:24:27.015541+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -49825,7 +49807,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10633884/security-engineer-ads-security",
     "description": "The ideal candidate will have a broad understanding of proactive security, have past experience leading security assessments, and have the ability to work with product and engineering teams in designing",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.152662+00:00",
+    "posted_at": "2026-12-19T16:24:27.015669+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -49843,7 +49825,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10568036/security-engineer-ai-security",
     "description": "Join the team that helps protect the Amazon and our customers. The scale of Amazon and diversity of customers means your work would have far-reaching impacts across a broad range of industries around the",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.152787+00:00",
+    "posted_at": "2026-12-19T16:24:27.015794+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -49861,7 +49843,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10568040/security-engineer-ai-security",
     "description": "Join the team that helps protect the Amazon and our customers. The scale of Amazon and diversity of customers means your work would have far-reaching impacts across a broad range of industries around the",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.152911+00:00",
+    "posted_at": "2026-12-19T16:24:27.015919+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -49879,7 +49861,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10535106/security-engineer-aws-security",
     "description": "Applicants must be Australian citizens and hold or be eligible to obtain an Australian Government Security Clearance, with the ability to successfully complete an Organisational Suitability Assessment.",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.153032+00:00",
+    "posted_at": "2026-12-19T16:24:27.016042+00:00",
     "tags": [
       "aws"
     ],
@@ -49899,7 +49881,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10535199/security-engineer-aws-security",
     "description": "We're looking for a Security Engineer to join the team that secures the foundational Identity and Crypto services powering AWS.You'll work directly with service teams across some of the most critical systems",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.153154+00:00",
+    "posted_at": "2026-12-19T16:24:27.016164+00:00",
     "tags": [
       "aws"
     ],
@@ -49919,7 +49901,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10584195/ai-security-engineer-ai-security",
     "description": "Come join Earth's most customer-centric company! Amazon is looking for an AI Security Engineer with strong insight and passion for security to ensure our AI applications are designed and built to the highest",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.153293+00:00",
+    "posted_at": "2026-12-19T16:24:27.016293+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -49937,7 +49919,7 @@
     "url": "https://www.amazon.jobs/en/jobs/3205651/security-engineer-stores-application-security",
     "description": "In Amazon Stores, we ship some of the widest arrays of technology found at any company. From amazon.com to world class machine learning pipelines, from Innovative digital healthcare to no-checkout retail,",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.153431+00:00",
+    "posted_at": "2026-12-19T16:24:27.016445+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -49955,7 +49937,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10578694/application-security-engineer-aws-security",
     "description": "Help us protect not only the Amazon Web Services (AWS) cloud computing environment but all of our customers as well! Since 2006, our great team at AWS has been enabling our customers to bring great ideas",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.153563+00:00",
+    "posted_at": "2026-12-19T16:24:27.016578+00:00",
     "tags": [
       "aws"
     ],
@@ -49975,7 +49957,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10598873/network-security-engineer-adc-security",
     "description": "AWS Security is looking for Security Engineers who can drive and improve Identity outcomes across the network for the largest cloud provider in the world. AWS is architected to be the most flexible and",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.153691+00:00",
+    "posted_at": "2026-12-19T16:24:27.016707+00:00",
     "tags": [
       "aws"
     ],
@@ -49995,7 +49977,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10613418/application-security-engineer-aws-security",
     "description": "Help us protect not only the Amazon Web Services (AWS) cloud computing environment but all of our customers as well! Since 2006, our great team at AWS has been enabling our customers to bring great ideas",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.153819+00:00",
+    "posted_at": "2026-12-19T16:24:27.016835+00:00",
     "tags": [
       "aws"
     ],
@@ -50015,7 +49997,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10630304/security-engineer-ii-amz27954-1",
     "description": "Employer: Amazon.com Services LLCPosition: Security Engineer II - AMZ27954.1Location: Seattle, WAMultiple Positions Available:Provide frontline support for all information security related issues, such",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.153947+00:00",
+    "posted_at": "2026-12-19T16:24:27.016965+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -50033,7 +50015,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10629906/security-engineer-iii-amz10563849",
     "description": "MULTIPLE POSITIONS AVAILABLEEmployer: AMAZON.COM SERVICES LLCOffered Position: Security Engineer IIIJob Location: Seattle, WashingtonJob Number: AMZ10563849Position Responsibilities:Lead high-quality application",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.154073+00:00",
+    "posted_at": "2026-12-19T16:24:27.017092+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -50051,7 +50033,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10628373/security-engineer-ii-amz10593754",
     "description": "MULTIPLE POSITIONS AVAILABLEEmployer: AMAZON WEB SERVICES, INC.Offered Position: Security Engineer IIJob Location: Seattle, WashingtonJob Number: AMZ10593754Position Responsibilities: Provide frontline",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.154200+00:00",
+    "posted_at": "2026-12-19T16:24:27.017220+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -50069,7 +50051,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10623475/security-engineer-ii-amz10587298",
     "description": "MULTIPLE POSITIONS AVAILABLEEmployer: AMAZON DEVELOPMENT CENTER U.S., INC.,Offered Position: Security Engineer IIJob Location: Seattle, WashingtonJob Number: AMZ10587298Position Responsibilities:Provide",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.154338+00:00",
+    "posted_at": "2026-12-19T16:24:27.017353+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -50087,7 +50069,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10618124/security-engineer-ii-amz27364-1",
     "description": "Employer: Amazon.com Services LLCPosition: Security Engineer II - AMZ27364.1Location: Austin, TXMultiple Positions Available:Provide frontline support for all information security related issues, such",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.154594+00:00",
+    "posted_at": "2026-12-19T16:24:27.017603+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
@@ -50105,7 +50087,7 @@
     "url": "https://www.amazon.jobs/en/jobs/10487669/security-engineer-ii-amz9802161",
     "description": "MULTIPLE POSITIONS AVAILABLEEmployer: AMAZON WEB SERVICES, INC.Offered Position: Security Engineer IIJob Location: Austin, TexasJob Number: AMZ9802161Position Responsibilities:Provide frontline support",
     "ats": "amazon-enterprise",
-    "posted_at": "2026-12-19T11:21:30.154806+00:00",
+    "posted_at": "2026-12-19T16:24:27.017735+00:00",
     "tags": [],
     "specialization": "Cybersecurity & AppSec",
     "experience_level": "Mid-Level (3\u20135 yrs)",
